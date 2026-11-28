@@ -1,0 +1,10 @@
+settings.json
+setup.json
+status.json
+retry*.json
+*.log
+portal-diagnostics*.json
+stop.flag
+*.exe
+*.zip
+work/

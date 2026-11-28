@@ -1,0 +1,44 @@
+{
+  "Version": 1,
+  "Ssid": "hfut-wlan",
+  "EthernetGateways": [],
+  "Probe": {
+    "Url": "http://www.msftconnecttest.com/connecttest.txt",
+    "ExpectedBody": "Microsoft Connect Test",
+    "VerifyUrl": "https://www.microsoft.com/robots.txt",
+    "VerifyStatus": 200,
+    "VerifyContains": "User-agent:",
+    "TimeoutSeconds": 5,
+    "OnlineIntervalSeconds": 150
+  },
+  "Portals": [
+    {
+      "Adapter": "DrComLegacy",
+      "Origin": "http://172.18.3.3",
+      "Address": "172.18.3.3",
+      "PagePath": "/0.htm",
+      "PageMarker": "Dr.COMWebLoginID_0.htm",
+      "ScriptPath": "/a41.js",
+      "FormName": "f0",
+      "LoginPath": "",
+      "Method": "POST",
+      "Encoding": "Form",
+      "UsernameField": "DDDDD",
+      "PasswordField": "upass"
+    },
+    {
+      "Adapter": "DrComLegacy",
+      "Origin": "http://172.18.2.2",
+      "Address": "172.18.2.2",
+      "PagePath": "/0.htm",
+      "PageMarker": "Dr.COMWebLoginID_0.htm",
+      "ScriptPath": "/a41.js",
+      "FormName": "f0",
+      "LoginPath": "",
+      "Method": "POST",
+      "Encoding": "Form",
+      "UsernameField": "DDDDD",
+      "PasswordField": "upass"
+    }
+  ]
+}
